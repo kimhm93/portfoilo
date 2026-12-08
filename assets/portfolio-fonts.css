@@ -57,7 +57,7 @@ body,
 .content-box {
   padding: clamp(.85rem, 2vw, 1.35rem);
   border-radius: .8rem;
-  background-color: #465b6b;
+  background-color: rgb(70 91 107 / 0.8);
 }
 
 .content-box > :last-child {

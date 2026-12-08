@@ -41,7 +41,29 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 <div class="content-box" markdown="1">
 
 <ul class="skills-list" markdown="0">
-  <li><strong>웹 프론트엔드</strong> — React, Vue, TypeScript</li>
+  <li>
+    <strong>웹 프론트엔드</strong>
+    <ul class="skill-chips" aria-label="웹 프론트엔드 기술">
+      <li class="skill-chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="1"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/>
+        </svg>
+        React
+      </li>
+      <li class="skill-chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M2 4h5l5 8 5-8h5L12 21z"/>
+        </svg>
+        Vue
+      </li>
+      <li class="skill-chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M6 9h7m-3.5 0v7m9-7h-2a1.75 1.75 0 0 0 0 3.5h.5a1.75 1.75 0 0 1 0 3.5h-2"/>
+        </svg>
+        TypeScript
+      </li>
+    </ul>
+  </li>
   <li>
     <strong>상태 및 데이터 관리</strong>
     <ul class="skill-chips" aria-label="상태 및 데이터 관리 기술">
@@ -70,7 +92,23 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
       </li>
     </ul>
   </li>
-  <li><strong>모바일</strong> — Flutter, React Native</li>
+  <li>
+    <strong>모바일</strong>
+    <ul class="skill-chips" aria-label="모바일 기술">
+      <li class="skill-chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M14 3h6L8 15l-3-3zm0 8h6l-7 7 3 3h-6l-3-3z"/>
+        </svg>
+        Flutter
+      </li>
+      <li class="skill-chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="6" y="2" width="12" height="20" rx="2"/><circle cx="12" cy="11" r="1"/><path d="M9 8l6 6m0-6-6 6m1 4h4"/>
+        </svg>
+        React Native
+      </li>
+    </ul>
+  </li>
 </ul>
 
 </div>
