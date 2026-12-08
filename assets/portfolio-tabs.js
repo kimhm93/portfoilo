@@ -6,7 +6,7 @@ const tabs = Array.from(menu.querySelectorAll("a"), (link) => ({
 
 function showCurrentPanel() {
   const current = tabs.find(({ link }) => link.hash === window.location.hash)
-    ?? tabs.find(({ link }) => link.hash === "#study");
+    ?? tabs.find(({ link }) => link.hash === "#resume");
 
   for (const tab of tabs) {
     tab.panel.hidden = tab !== current;
