@@ -53,15 +53,6 @@ body,
   display: none;
 }
 
-.markdown-body :is(h2, h3):not(#resume > h3:first-of-type) {
-  box-sizing: border-box;
-  width: 100%;
-  padding: .2em .55em;
-  border-radius: .45em;
-  background-color: #cf7451;
-  color: #fff;
-  text-shadow: none;
-}
 
 .content-box {
   padding: clamp(.85rem, 2vw, 1.35rem);
