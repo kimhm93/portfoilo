@@ -1,8 +1,6 @@
 ---
-title: 기술 포트폴리오
+title: 김학민
 ---
-
-# 기술 포트폴리오
 
 <link rel="stylesheet" href="assets/portfolio-tabs.css">
 <nav class="portfolio-tabs" aria-label="포트폴리오 메뉴" data-portfolio-tabs>
