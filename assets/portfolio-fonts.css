@@ -72,7 +72,7 @@ body,
   position: relative;
   isolation: isolate;
   padding: 20px;
-  border-radius: 0 6px;
+  border-radius: 0 12px;
   background-color: #465b6b;
   color: #465b6b;
   text-shadow: none;
@@ -85,7 +85,7 @@ body,
   position: absolute;
   z-index: -1;
   inset: var(--outline);
-  border-radius: 0 2px;
+  border-radius: 0 8px;
   background-color: #fff;
 }
 
