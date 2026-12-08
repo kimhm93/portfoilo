@@ -5,9 +5,9 @@ title: 김학민
 <link rel="stylesheet" href="assets/portfolio-fonts.css">
 
 <link rel="stylesheet" href="assets/portfolio-tabs.css">
-<nav class="portfolio-tabs" aria-label="포트폴리오 메뉴" data-portfolio-tabs>
+<nav class="portfolio-tabs" aria-label="PORTFOILO 메뉴" data-portfolio-tabs>
   <a href="#resume">이력서</a>
-  <a href="#portfolio">포트폴리오</a>
+  <a href="#portfolio">PORTFOILO</a>
   <a href="#study">스터디</a>
   <a href="#contact">Contact</a>
 </nav>
@@ -126,7 +126,7 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 
 <section id="portfolio" markdown="1">
 
-## 포트폴리오
+## PORTFOILO
 
 ### 대표 프로젝트
 
