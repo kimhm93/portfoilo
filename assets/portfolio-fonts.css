@@ -54,10 +54,39 @@ body,
 }
 
 
+.content-box,
+.content-box::before {
+  clip-path: polygon(
+    var(--cut) 0,
+    100% 0,
+    100% calc(100% - var(--cut)),
+    calc(100% - var(--cut)) 100%,
+    0 100%,
+    0 var(--cut)
+  );
+}
+
 .content-box {
+  --cut: 28px;
+  --outline: 4px;
+  position: relative;
+  isolation: isolate;
   padding: 20px;
-  clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
-  background-color: rgb(70 91 107 / 0.8);
+  border-radius: 0 6px;
+  background-color: #465b6b;
+  color: #465b6b;
+  text-shadow: none;
+}
+
+.content-box::before {
+  /* Inset the diagonal edge by the same distance as the straight edges. */
+  --cut: 25.66px;
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: var(--outline);
+  border-radius: 0 2px;
+  background-color: #fff;
 }
 
 .content-box > :last-child {
