@@ -1,4 +1,4 @@
-name: Archive portfolio for private wiki
+name: Sync portfolio to private wiki
 
 on:
   push:
@@ -13,14 +13,19 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: sync-portfolio-to-private-wiki
+  cancel-in-progress: false
+
 jobs:
-  archive:
+  sync:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: false
-      - name: Save portfolio snapshot
+      - name: Update portfolio files
         env:
           WIKI_DEPLOY_KEY: ${{ secrets.WIKI_DEPLOY_KEY }}
         shell: bash
@@ -35,21 +40,29 @@ jobs:
           curl --fail --silent --show-error https://api.github.com/meta |
             jq -er '.ssh_keys[] | "github.com " + .' > "$known_hosts"
           export GIT_SSH_COMMAND="ssh -i $key_file -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$known_hosts"
-          source_dir="$PWD"
+          source_sha=$(git rev-parse HEAD)
+          source_files=$(mktemp -d "$RUNNER_TEMP/portfolio-source.XXXXXX")
+          git archive "$source_sha" -- index.md assets litellm-local-portfolio | tar -xf - -C "$source_files"
+
           target_dir="$RUNNER_TEMP/private-wiki"
-          snapshot="raw/portfoilo-$GITHUB_SHA"
+          portfolio_path="raw/portfoilo"
           git clone git@github.com:kimhm93/personal-llm-wiki.git "$target_dir"
           cd "$target_dir"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3; do
-            if test -d "$snapshot"; then
+            if test -L raw || test -L "$portfolio_path"; then
+              echo "Refusing to sync into a symbolic link" >&2
+              exit 1
+            fi
+            mkdir -p "$portfolio_path"
+            rsync -a --checksum --delete -- "$source_files/" "$portfolio_path/"
+            git add -A -- "$portfolio_path"
+            if git diff --cached --quiet -- "$portfolio_path"; then
+              echo "Portfolio files are already up to date"
               exit 0
             fi
-            mkdir -p "$snapshot"
-            git -C "$source_dir" archive "$GITHUB_SHA" -- index.md assets litellm-local-portfolio | tar -xf - -C "$snapshot"
-            git add -- "$snapshot"
-            git commit -m "Archive portfolio $GITHUB_SHA"
+            git commit -m "Sync portfolio from $source_sha"
             if git push origin HEAD:main; then
               exit 0
             fi
