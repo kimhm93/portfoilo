@@ -1,0 +1,17 @@
+.portfolio-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #d0d7de;
+}
+
+.portfolio-tabs a {
+  padding: 0.5rem 0.4rem;
+  border-bottom: 2px solid transparent;
+}
+
+.portfolio-tabs a[aria-current="true"] {
+  border-bottom-color: currentColor;
+  font-weight: 700;
+}

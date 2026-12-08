@@ -4,21 +4,31 @@ title: 기술 포트폴리오
 
 # 기술 포트폴리오
 
-[이력서](#resume) · [포트폴리오](#portfolio) · [스터디](#study) · [Contact](#contact)
+<link rel="stylesheet" href="assets/portfolio-tabs.css">
+<nav class="portfolio-tabs" aria-label="포트폴리오 메뉴" data-portfolio-tabs>
+  <a href="#resume">이력서</a>
+  <a href="#portfolio">포트폴리오</a>
+  <a href="#study">스터디</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-<a id="resume"></a>
+<section id="resume" markdown="1">
 
 ## 이력서
 
 <!-- 경력, 기술 스택, 이력서 링크 -->
 
-<a id="portfolio"></a>
+</section>
+
+<section id="portfolio" markdown="1">
 
 ## 포트폴리오
 
 <!-- 대표 프로젝트와 담당 역할 -->
 
-<a id="study"></a>
+</section>
+
+<section id="study" markdown="1">
 
 ## 스터디
 
@@ -31,6 +41,14 @@ LiteLLM과 Open WebUI를 로컬에서 구성하면서 확인한 결과와 문제
 | [Docker·PostgreSQL·애플리케이션 로그 점검](litellm-local-portfolio/docker-postgresql-app-logs.html) | PostgreSQL 체크포인트 기록과 애플리케이션 요청 로그를 구분한 과정 |
 | [Open WebUI 데이터 볼륨 백업](litellm-local-portfolio/openwebui-volume-backup.html) | 백업 아카이브에서 `webui.db` 포함 여부를 확인한 과정 |
 
+</section>
+
+<section id="contact" markdown="1">
+
 ## Contact
 
 <!-- 공개할 연락처와 프로필 링크 -->
+
+</section>
+
+<script src="assets/portfolio-tabs.js" defer></script>
