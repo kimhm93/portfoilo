@@ -1,3 +1,7 @@
+body {
+  background-color: rgb(163, 204, 163);
+}
+
 .portfolio-tabs {
   display: flex;
   flex-wrap: wrap;
