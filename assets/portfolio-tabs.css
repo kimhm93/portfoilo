@@ -1,17 +1,86 @@
 .portfolio-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 0.75rem;
-  margin-bottom: 1.5rem;
+  gap: .25rem .75rem;
+  margin-bottom: 2rem;
   border-bottom: 1px solid #d0d7de;
 }
 
 .portfolio-tabs a {
-  padding: 0.5rem 0.4rem;
+  padding: .6rem .5rem;
+  text-decoration: none;
   border-bottom: 2px solid transparent;
 }
 
 .portfolio-tabs a[aria-current="true"] {
   border-bottom-color: currentColor;
   font-weight: 700;
+}
+
+
+.portfolio-tabs ~ section {
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.portfolio-tabs ~ section h3 {
+  margin-top: 1.9rem;
+}
+
+#resume > h3:first-of-type {
+  font-size: clamp(1.85rem, 5vw, 2.8rem);
+  margin-top: 1rem;
+  margin-bottom: .2rem;
+}
+
+#resume > h3:first-of-type + p {
+  margin-bottom: .9rem;
+}
+
+.career-list,
+.case-grid,
+.project-list {
+  padding: 0;
+  list-style: none;
+}
+
+.career-list,
+.case-grid {
+  display: grid;
+  gap: .75rem;
+}
+
+.case-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+
+.career-list > li,
+.case-grid > li {
+  margin: 0;
+  padding: .85rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: .75rem;
+}
+
+.case-grid > li > strong,
+.case-grid > li > a,
+.career-list > li > strong {
+  display: block;
+  margin-bottom: .25rem;
+}
+
+.study-grid > li {
+  border-top: 3px solid #487a6c;
+}
+
+.project-list > li {
+  margin: 0;
+  padding: .65rem 0;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+@media (max-width: 420px) {
+  .portfolio-tabs {
+    gap: .15rem .4rem;
+  }
 }

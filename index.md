@@ -22,10 +22,9 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 
 ### 경력
 
-| 기간 | 소속 및 역할 | 주요 업무 |
-|---|---|---|
-| 2026.06–2026.10 | 프리랜서 프론트엔드 개발 | React 기반 쉐이크모바일 다이렉트몰 모바일 웹 개발 |
-| 2020.10–2026.02 | ㈜엑스티 프론트엔드팀 | 웹 서비스, 하이브리드 앱, 키오스크 개발 및 운영 |
+- **프리랜서 프론트엔드 개발** (2026.06–2026.10) — React 기반 쉐이크모바일 다이렉트몰 모바일 웹 개발
+- **㈜엑스티 프론트엔드팀** (2020.10–2026.02) — 웹 서비스, 하이브리드 앱, 키오스크 개발 및 운영
+{: .career-list}
 
 ### 기술
 
@@ -49,6 +48,7 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 - **초록우산 앱** — 앱 리뉴얼과 운영에서 PL 역할을 맡고 React·Flutter 웹뷰 기반 하이브리드 앱 개발에 참여
 - **한화 리조트 키오스크** — 셀프 체크인 화면과 키오스크 장비 간 인터페이스 통신 개발 및 운영
 - **푸디스트 앱** — React Native 버전 업그레이드와 빌드·배포 환경 재구축
+{: .case-grid}
 
 ### 참여 프로젝트
 
@@ -66,6 +66,7 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 - **미디어윌 케어** (2021.01–2022.01) — Vue 2·Nuxt 기반 간병인 중개 플랫폼과 웹뷰 기반 하이브리드 앱 개발·운영
 - **국토부 CCTV 관리 웹** (2020.11–2021.01) — Vue 2 기반 CCTV 관리자 웹 운영 및 Internet Explorer 버전별 오류 대응
 - **웰리힐리파크** (2020.10–2021.01) — 리조트 웹사이트 퍼블리싱
+{: .project-list}
 
 </section>
 
@@ -73,14 +74,13 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 
 ## 스터디
 
-LiteLLM과 Open WebUI를 로컬에서 구성하면서 확인한 결과와 문제 해결 과정을 정리했어요.
+로컬에서 직접 띄워 보고, 막힌 부분은 로그부터 살펴봤어요.
 
-| 사례 | 주요 내용 |
-|---|---|
-| [LiteLLM 로컬 실행 및 모델 등록](litellm-local-portfolio/litellm-docker-setup.html) | Docker Compose로 로컬 환경을 구성하고 관리 화면에서 모델을 등록한 과정 |
-| [Open WebUI 연동 및 Virtual Key 확인](litellm-local-portfolio/openwebui-virtual-key.html) | Prefix ID로 연결을 구분하고 LiteLLM 로그에서 키 별칭 일치를 확인한 과정 |
-| [Docker·PostgreSQL·애플리케이션 로그 점검](litellm-local-portfolio/docker-postgresql-app-logs.html) | PostgreSQL 체크포인트 기록과 애플리케이션 요청 로그를 구분한 과정 |
-| [Open WebUI 데이터 볼륨 백업](litellm-local-portfolio/openwebui-volume-backup.html) | 백업 아카이브에서 `webui.db` 포함 여부를 확인한 과정 |
+- [LiteLLM 로컬 실행 및 모델 등록](litellm-local-portfolio/litellm-docker-setup.html) — Docker Compose로 로컬 환경을 구성하고 관리 화면에서 모델을 등록한 과정
+- [Open WebUI 연동 및 Virtual Key 확인](litellm-local-portfolio/openwebui-virtual-key.html) — Prefix ID로 연결을 구분하고 LiteLLM 로그에서 키 별칭 일치를 확인한 과정
+- [Docker·PostgreSQL·애플리케이션 로그 점검](litellm-local-portfolio/docker-postgresql-app-logs.html) — PostgreSQL 체크포인트 기록과 애플리케이션 요청 로그를 구분한 과정
+- [Open WebUI 데이터 볼륨 백업](litellm-local-portfolio/openwebui-volume-backup.html) — 백업 아카이브에서 `webui.db` 포함 여부를 확인한 과정
+{: .case-grid .study-grid}
 
 </section>
 
