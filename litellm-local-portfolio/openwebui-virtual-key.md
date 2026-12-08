@@ -2,6 +2,8 @@
 title: "Open WebUI 연동 및 Virtual Key 사용 확인"
 ---
 
+<link rel="stylesheet" href="../assets/portfolio-fonts.css">
+
 # Open WebUI 연동 및 Virtual Key 사용 확인
 
 ## 목표

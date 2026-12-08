@@ -2,6 +2,8 @@
 title: "Docker Compose 기반 LiteLLM 로컬 실행 및 모델 등록"
 ---
 
+<link rel="stylesheet" href="../assets/portfolio-fonts.css">
+
 # Docker Compose 기반 LiteLLM 로컬 실행 및 모델 등록
 
 ## 목표

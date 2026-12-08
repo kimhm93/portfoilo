@@ -2,6 +2,8 @@
 title: "Open WebUI 데이터 볼륨 백업 및 컨테이너 재구성 검토"
 ---
 
+<link rel="stylesheet" href="../assets/portfolio-fonts.css">
+
 # Open WebUI 데이터 볼륨 백업 및 컨테이너 재구성 검토
 
 ## 목표

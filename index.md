@@ -2,6 +2,8 @@
 title: 김학민
 ---
 
+<link rel="stylesheet" href="assets/portfolio-fonts.css">
+
 <link rel="stylesheet" href="assets/portfolio-tabs.css">
 <nav class="portfolio-tabs" aria-label="포트폴리오 메뉴" data-portfolio-tabs>
   <a href="#resume">이력서</a>

@@ -2,6 +2,8 @@
 title: "Docker·PostgreSQL·애플리케이션 로그 점검"
 ---
 
+<link rel="stylesheet" href="../assets/portfolio-fonts.css">
+
 # Docker·PostgreSQL·애플리케이션 로그 점검
 
 ## 목표
