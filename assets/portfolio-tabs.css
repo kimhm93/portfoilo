@@ -23,16 +23,6 @@
   overflow-wrap: anywhere;
 }
 
-.portfolio-tabs ~ section > h2 {
-  width: fit-content;
-  max-width: 100%;
-  padding: .2em .55em;
-  border-radius: .45em;
-  background-color: #ffd39a;
-  color: #294e3c;
-  text-shadow: none;
-}
-
 .portfolio-tabs ~ section h3 {
   margin-top: 1.9rem;
 }
