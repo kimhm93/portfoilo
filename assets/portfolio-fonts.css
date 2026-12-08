@@ -98,3 +98,7 @@ body,
   padding-left: 0;
   list-style-position: inside;
 }
+
+.markdown-body ul:not(.career-list, .case-grid, .project-list, .skill-chips) > li {
+  padding-inline-start: 10px;
+}
