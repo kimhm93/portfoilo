@@ -18,26 +18,42 @@ title: 김학민
 
 ### 김학민
 
+<div class="content-box" markdown="1">
+
 **Frontend Developer**
 
 React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flutter 웹뷰 기반 하이브리드 앱과 키오스크도 다뤘으며, 초록우산 앱 리뉴얼에서 프로젝트 리드(PL) 역할을 맡았습니다.
 
+</div>
+
 ### 경력
+
+<div class="content-box" markdown="1">
 
 - **프리랜서 프론트엔드 개발** (2026.06–2026.10) — React 기반 쉐이크모바일 다이렉트몰 모바일 웹 개발
 - **㈜엑스티 프론트엔드팀** (2020.10–2026.02) — 웹 서비스, 하이브리드 앱, 키오스크 개발 및 운영
 {: .career-list}
 
+</div>
+
 ### 기술
+
+<div class="content-box" markdown="1">
 
 - **웹 프론트엔드** — React, Vue, TypeScript
 - **상태 및 데이터 관리** — TanStack, Zustand, Recoil
 - **모바일** — Flutter, React Native
 
+</div>
+
 ### 학력
+
+<div class="content-box" markdown="1">
 
 - **국가평생교육진흥원 컴퓨터공학** (2022.11–2023.02)
 - **명지전문대학 컴퓨터전자과** (2012.03–2017.08)
+
+</div>
 
 </section>
 
@@ -47,12 +63,18 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 
 ### 대표 프로젝트
 
+<div class="content-box" markdown="1">
+
 - **초록우산 앱** — 앱 리뉴얼과 운영에서 PL 역할을 맡고 React·Flutter 웹뷰 기반 하이브리드 앱 개발에 참여
 - **한화 리조트 키오스크** — 셀프 체크인 화면과 키오스크 장비 간 인터페이스 통신 개발 및 운영
 - **푸디스트 앱** — React Native 버전 업그레이드와 빌드·배포 환경 재구축
 {: .case-grid}
 
+</div>
+
 ### 참여 프로젝트
+
+<div class="content-box" markdown="1">
 
 - **쉐이크모바일 다이렉트몰** (2026.06–2026.10) — React 기반 모바일 웹 프론트엔드 개발
 - **Mozaiq** (2025.11–2025.12) — Vue 2 기반 프라이빗 별장 멤버십 홍보 사이트 오류 수정
@@ -70,11 +92,15 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 - **웰리힐리파크** (2020.10–2021.01) — 리조트 웹사이트 퍼블리싱
 {: .project-list}
 
+</div>
+
 </section>
 
 <section id="study" markdown="1">
 
 ## 스터디
+
+<div class="content-box" markdown="1">
 
 로컬에서 직접 띄워 보고, 막힌 부분은 로그부터 살펴봤어요.
 
@@ -83,6 +109,8 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 - [Docker·PostgreSQL·애플리케이션 로그 점검](litellm-local-portfolio/docker-postgresql-app-logs.html) — PostgreSQL 체크포인트 기록과 애플리케이션 요청 로그를 구분한 과정
 - [Open WebUI 데이터 볼륨 백업](litellm-local-portfolio/openwebui-volume-backup.html) — 백업 아카이브에서 `webui.db` 포함 여부를 확인한 과정
 {: .case-grid .study-grid}
+
+</div>
 
 </section>
 

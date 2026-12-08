@@ -37,10 +37,6 @@
   margin-bottom: .2rem;
 }
 
-#resume > h3:first-of-type + p {
-  margin-bottom: .9rem;
-}
-
 .career-list,
 .case-grid,
 .project-list {

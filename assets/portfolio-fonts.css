@@ -60,4 +60,15 @@ body,
   border-radius: .45em;
   background-color: #ffd39a;
   color: #fff;
+  text-shadow: none;
+}
+
+.content-box {
+  padding: clamp(.85rem, 2vw, 1.35rem);
+  border-radius: .8rem;
+  background-color: #465b6b;
+}
+
+.content-box > :last-child {
+  margin-bottom: 0;
 }
