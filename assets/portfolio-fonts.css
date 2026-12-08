@@ -9,6 +9,11 @@ body,
 .markdown-body {
   background-color: rgb(163, 204, 163);
   color: #fff;
+  text-shadow: 0 1px 1px #294e3c;
+}
+
+.markdown-body :is(h1, h2, h3, h4, h5, h6) {
+  text-shadow: 0 2px 2px #294e3c;
 }
 
 .markdown-body :is(a, h1, h2, h3, h4, h5, h6, blockquote, code, pre, .highlight span) {
