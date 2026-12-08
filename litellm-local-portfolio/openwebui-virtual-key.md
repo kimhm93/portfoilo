@@ -1,3 +1,7 @@
+---
+title: "Open WebUI 연동 및 Virtual Key 사용 확인"
+---
+
 # Open WebUI 연동 및 Virtual Key 사용 확인
 
 ## 목표
