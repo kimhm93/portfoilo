@@ -55,8 +55,8 @@ body,
 
 
 .content-box {
-  padding: clamp(.85rem, 2vw, 1.35rem);
-  border-radius: .8rem;
+  padding: 20px;
+  clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
   background-color: rgb(70 91 107 / 0.8);
 }
 
