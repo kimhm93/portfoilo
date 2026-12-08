@@ -4,3 +4,25 @@ body,
 .markdown-body {
   font-family: "Jua", sans-serif;
 }
+
+body,
+.markdown-body {
+  background-color: rgb(163, 204, 163);
+  color: #fff;
+}
+
+.markdown-body :is(a, h1, h2, h3, h4, h5, h6, blockquote, code, pre, .highlight span) {
+  color: inherit;
+}
+
+.markdown-body :is(h1, h2, hr, blockquote, table, tr, th, td) {
+  border: 0;
+}
+
+.markdown-body :is(tr, tr:nth-child(2n), th, td, code, pre, .highlight) {
+  background-color: transparent;
+}
+
+.markdown-body hr {
+  display: none;
+}
