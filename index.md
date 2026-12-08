@@ -40,9 +40,38 @@ React와 Vue 기반의 웹 서비스를 개발하고 운영해 왔습니다. Flu
 
 <div class="content-box" markdown="1">
 
-- **웹 프론트엔드** — React, Vue, TypeScript
-- **상태 및 데이터 관리** — TanStack, Zustand, Recoil
-- **모바일** — Flutter, React Native
+<ul class="skills-list" markdown="0">
+  <li><strong>웹 프론트엔드</strong> — React, Vue, TypeScript</li>
+  <li>
+    <strong>상태 및 데이터 관리</strong>
+    <ul class="skill-chips" aria-label="상태 및 데이터 관리 기술">
+      <li class="skill-chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <ellipse cx="12" cy="5" rx="8" ry="3"/>
+          <path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/>
+        </svg>
+        TanStack
+      </li>
+      <li class="skill-chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="4" y="7" width="16" height="14" rx="2"/>
+          <path d="M3 3h18M9 11h6"/>
+        </svg>
+        Zustand
+      </li>
+      <li class="skill-chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="m10.3 13.7-3.6 3.6m7-7 3.6-3.6"/>
+          <circle cx="5" cy="19" r="2.5"/>
+          <circle cx="12" cy="12" r="2.5"/>
+          <circle cx="19" cy="5" r="2.5"/>
+        </svg>
+        Recoil
+      </li>
+    </ul>
+  </li>
+  <li><strong>모바일</strong> — Flutter, React Native</li>
+</ul>
 
 </div>
 

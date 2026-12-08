@@ -77,3 +77,33 @@
     gap: .15rem .4rem;
   }
 }
+
+.skills-list .skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: .4rem 0 .65rem;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-chips > .skill-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .35em;
+  margin: 0;
+  padding: .15em .65em;
+  border-radius: 999px;
+  background-color: #314451;
+}
+
+.skill-chip > svg {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
