@@ -11,12 +11,8 @@ body,
 .markdown-body {
   background-color: rgb(163, 204, 163);
   color: #fff;
-  -webkit-text-stroke: .65px #294e3c;
+  -webkit-text-stroke: 2px #294e3c;
   paint-order: stroke fill;
-}
-
-.markdown-body :is(h1, h2, h3, h4, h5, h6) {
-  -webkit-text-stroke-width: 1.2px;
 }
 
 /* Heading sizes and spacing distinguish sections without divider lines. */
